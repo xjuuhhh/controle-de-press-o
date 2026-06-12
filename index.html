@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <LINK rel="stylesheet" href="/style.css">
+    <title>CME-Controle de pressão</title>
+</head>
+<body>
+    
+    <div class="painel" id="painel">
+
+    <div class="topo">
+      <span>CME - Central de Material e Esterilização</span>
+      <span>Equipamento: AC-24</span>
+    </div>
+
+    <div class="circulo">
+      <h1 id="visor">0</h1>
+      <p>LIBRAS / PSI</p>
+    </div>
+
+    <button onclick="injetarVapor()">
+      Injetar Vapor (+5 PSI)
+    </button>
+
+    <button class="reset" onclick="resetarPressao()">
+      Abrir Válvula de Escape (Reset)
+    </button>
+
+    <div id="alerta"></div>
+
+  </div>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
+
